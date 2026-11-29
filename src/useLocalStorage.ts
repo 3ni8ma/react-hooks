@@ -1,4 +1,4 @@
-// Update: 2026-11-28 22:30:28
+// Update: 2026-11-28 23:00:08
 import { useState, useCallback, useEffect } from 'react';
 
 export function useLocalStorage<T>(key: string, initialValue: T): [T, (value: T | ((prev: T) => T)) => void] {
