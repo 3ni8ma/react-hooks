@@ -1,4 +1,4 @@
-// Update: 2026-12-03 22:30:17
+// Update: 2026-12-03 23:30:23
 import { useState, useEffect, useRef, useCallback } from 'react';
 
 export function useDebounce<T>(value: T, delay: number = 500): [T, () => void] {
