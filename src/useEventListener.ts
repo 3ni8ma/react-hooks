@@ -1,4 +1,4 @@
-// Update: 2026-12-08 21:00:27
+// Update: 2026-12-08 22:00:21
 import { useEffect, useRef } from 'react';
 
 type EventMap = WindowEventMap & HTMLElementEventMap & DocumentEventMap;
