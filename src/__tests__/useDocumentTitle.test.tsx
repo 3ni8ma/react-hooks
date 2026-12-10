@@ -1,4 +1,4 @@
-// Updated: 2026-12-09 21:30:10
+// Updated: 2026-12-09 22:00:16
 import { renderHook } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { useDocumentTitle } from '../useDocumentTitle';
