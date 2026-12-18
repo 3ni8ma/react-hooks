@@ -1,4 +1,4 @@
-// Updated: 2026-12-17 22:30:18
+// Updated: 2026-12-17 23:00:32
 import { renderHook, act } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { useOnlineStatus } from '../useOnlineStatus';
