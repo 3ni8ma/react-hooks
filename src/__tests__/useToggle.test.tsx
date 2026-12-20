@@ -1,4 +1,4 @@
-// Updated: 2026-12-19 21:00:11
+// Updated: 2026-12-19 22:00:14
 import { renderHook, act } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { useToggle } from '../useToggle';
