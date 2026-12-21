@@ -1,4 +1,4 @@
-// Update: 2026-12-20 21:30:26
+// Update: 2026-12-20 22:00:34
 import { useRef, useEffect } from 'react';
 
 export function usePrevious<T>(value: T): T | undefined {
